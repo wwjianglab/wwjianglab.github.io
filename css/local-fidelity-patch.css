@@ -34,6 +34,19 @@
    CONTACT on one row. Do not alter the original hidden items.
    ========================================================= */
 
+/* Bound the high-resolution logo independently of its intrinsic size. */
+.new-header .new-logo {
+    width: 320px;
+    max-width: 28vw;
+}
+
+.new-header .new-logo img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
 .top-nav-box .menu ul {
     display: flex !important;
     flex-wrap: nowrap !important;
